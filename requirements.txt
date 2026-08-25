@@ -1,0 +1,6 @@
+# Python 3.10. Also needs ffmpeg on PATH to write the demo videos
+# (conda: `conda install -c conda-forge ffmpeg`; apt: `apt install ffmpeg`).
+numpy==1.23.5
+matplotlib==3.7.1
+torch==2.5.0
+gpytorch==1.9.0
